@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo essay title · Nachu2j’s Blog</title>
+
+    <!-- Paths start with ../ because articles live one folder down. -->
+    <script>document.documentElement.classList.add('js')</script>
+    <link rel="stylesheet" href="../styles/style.css">
+    <script src="../scripts/main.js" defer></script>
+</head>
+
+<!-- ==========================================================================
+     TEMPLATE: PHOTO ESSAY  (big images first, short text around them)
+
+     HOW TO USE
+       1. Copy into /articles and rename it.
+       2. Change the title, then stack as many CHAPTERS as you want.
+       3. A chapter is one <section> using one of the layouts below:
+            LAYOUT 1  Wide image with caption and text underneath
+            LAYOUT 2  Image on the left, text on the right
+            LAYOUT 3  Text on the left, image on the right
+            LAYOUT 4  Edge-to-edge cinematic image (no text)
+       Copy a chapter, paste it below another one and edit it.
+     ========================================================================== -->
+
+<body>
+
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="../index.html">Nachu2j</a>
+            <nav class="nav" aria-label="Main">
+                <a class="link" href="../index.html#articles">Articles</a>
+                <a class="link" href="../gallery.html">Gallery</a>
+                <a class="link" href="https://www.instagram.com/nachu2j/" target="_blank" rel="noopener">Instagram</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <header class="article-head wrap">
+            <a class="back link" href="../index.html#articles">All articles</a>
+            <h1 class="title">Photo essay title</h1>
+            <p class="meta">14 December 2026</p>
+        </header>
+
+
+        <!-- ===================== LAYOUT 1: WIDE IMAGE + TEXT BELOW ===================== -->
+        <section class="section-tight wrap">
+            <div class="grid flow">
+                <figure class="span-12" style="margin: 0;">
+                    <div class="frame ratio-16x9" data-reveal>
+                        <img src="../images/penguin.jpg" alt="Describe the image" loading="lazy">
+                    </div>
+                </figure>
+                <p class="small muted span-4">Caption: where, when, what.</p>
+                <p class="span-6 start-7">The story of this picture, in a few sentences.</p>
+            </div>
+        </section>
+
+
+        <!-- ===================== LAYOUT 2: IMAGE LEFT, TEXT RIGHT ===================== -->
+        <section class="section-tight wrap">
+            <div class="grid flow">
+                <figure class="span-7" style="margin: 0;">
+                    <div class="frame ratio-4x5" data-reveal>
+                        <img src="../images/froggyhappy.webp" alt="Describe the image" loading="lazy">
+                    </div>
+                </figure>
+                <div class="span-4 start-9 align-end">
+                    <h2 class="lede">A short title for this chapter</h2>
+                    <p class="muted" style="margin-top: 1rem;">A few sentences next to the image.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ===================== LAYOUT 3: TEXT LEFT, IMAGE RIGHT ===================== -->
+        <section class="section-tight wrap">
+            <div class="grid flow">
+                <div class="span-4 align-end">
+                    <h2 class="lede">Another chapter title</h2>
+                    <p class="muted" style="margin-top: 1rem;">A few sentences next to the image.</p>
+                </div>
+                <figure class="span-7 start-6" style="margin: 0;">
+                    <div class="frame ratio-1x1" data-reveal>
+                        <img src="../images/magnified.jpg" alt="Describe the image" loading="lazy">
+                    </div>
+                </figure>
+            </div>
+        </section>
+
+
+        <!-- ===================== LAYOUT 4: EDGE-TO-EDGE IMAGE =====================
+             No .wrap around it, so it runs to the screen edges. -->
+        <section class="section-tight">
+            <figure style="margin: 0;">
+                <div class="frame ratio-21x9" data-reveal>
+                    <img src="../images/penguin.jpg" alt="Describe the image" loading="lazy">
+                </div>
+            </figure>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>2026. Ignacio González Orozco</span>
+            <a class="link" href="https://www.instagram.com/nachu2j/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+    </footer>
+
+</body>
+</html>

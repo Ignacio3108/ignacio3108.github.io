@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery · Nachu2j’s Blog</title>
+
+    <script>document.documentElement.classList.add('js')</script>
+    <link rel="stylesheet" href="./styles/style.css">
+    <script src="./scripts/main.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="./index.html">Nachu2j</a>
+            <nav class="nav" aria-label="Main">
+                <a class="link" href="./index.html#articles">Articles</a>
+                <a class="link" href="./gallery.html" aria-current="page">Gallery</a>
+                <a class="link" href="https://www.instagram.com/nachu2j/" target="_blank" rel="noopener">Instagram</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="article-head wrap">
+            <h1 class="title">Gallery</h1>
+            <p class="meta">Click an image to view it full screen.</p>
+        </section>
+
+        <!-- ======================== IMAGE WALL ========================
+             Images flow into columns and keep their own proportions.
+             TO ADD AN IMAGE: copy one <figure> block, paste it anywhere in the list,
+             and change href (big image), src (same image or a smaller copy), alt and caption.
+             The text in alt is also what the full-screen viewer shows as the caption. -->
+        <section class="wrap">
+            <div class="masonry">
+
+                <figure>
+                    <a href="./images/froggyhappy.webp" data-lightbox>
+                        <div class="frame ratio-auto" data-reveal>
+                            <img src="./images/froggyhappy.webp" alt="A tree frog with a wide open mouth on a patch of moss" loading="lazy" width="1600" height="1600">
+                        </div>
+                    </a>
+                </figure>
+
+                <figure>
+                    <a href="./images/penguin.jpg" data-lightbox>
+                        <div class="frame ratio-auto" data-reveal>
+                            <img src="./images/penguin.jpg" alt="A penguin leaping out of the water onto the ice" loading="lazy" width="976" height="549">
+                        </div>
+                    </a>
+                </figure>
+
+                <figure>
+                    <a href="./images/magnified.jpg" data-lightbox>
+                        <div class="frame ratio-auto" data-reveal>
+                            <img src="./images/magnified.jpg" alt="Failure, Magnified: album cover with a frog standing against a sunset" loading="lazy" width="1200" height="1200">
+                        </div>
+                    </a>
+                </figure>
+
+                <figure>
+                    <a href="./images/image_1.jpg" data-lightbox>
+                        <div class="frame ratio-auto" data-reveal>
+                            <img src="./images/image_1.jpg" alt="My setup: a CRT television with a game on screen, and consoles below" loading="lazy" width="1200" height="1600">
+                        </div>
+                    </a>
+                </figure>
+
+                <figure>
+                    <a href="./images/froggy.jpg" data-lightbox>
+                        <div class="frame ratio-auto" data-reveal>
+                            <img src="./images/froggy.jpg" alt="A pale green frog resting on a metal bar" loading="lazy" width="2048" height="2390">
+                        </div>
+                    </a>
+                </figure>
+
+                <figure>
+                    <a href="./images/Another_Green_World.jpg" data-lightbox>
+                        <div class="frame ratio-auto" data-reveal>
+                            <img src="./images/Another_Green_World.jpg" alt="Cover of Another Green World by Eno" loading="lazy" width="320" height="320">
+                        </div>
+                    </a>
+                </figure>
+
+                <figure>
+                    <a href="./images/ps2gif.gif" data-lightbox>
+                        <div class="frame ratio-auto" data-reveal>
+                            <img src="./images/ps2gif.gif" alt="The PlayStation 2 start-up animation of floating blocks" loading="lazy" width="720" height="480">
+                        </div>
+                    </a>
+                </figure>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>2026. Ignacio González Orozco</span>
+            <a class="link" href="https://www.instagram.com/nachu2j/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+    </footer>
+
+</body>
+</html>

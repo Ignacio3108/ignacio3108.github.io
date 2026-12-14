@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery title · Nachu2j’s Blog</title>
+
+    <!-- Paths start with ../ because this file lives in a subfolder.
+         If you move the finished page to the main folder (next to index.html),
+         change every ../ in this file to ./ -->
+    <script>document.documentElement.classList.add('js')</script>
+    <link rel="stylesheet" href="../styles/style.css">
+    <script src="../scripts/main.js" defer></script>
+</head>
+
+<!-- ==========================================================================
+     TEMPLATE: GALLERY  (a wall of images, click to enlarge)
+
+     HOW TO USE
+       1. Copy this file, rename it (e.g. trip-2026.html) and place it in the folder
+          that matches the paths above.
+       2. Change the title and intro.
+       3. Add one <figure> per image (copy the block below).
+       4. Link to the page from the nav in the header.
+
+     ABOUT THE IMAGES
+       - href="..."  is the BIG image shown when clicked.
+       - src="..."   is the image shown in the wall. It can be the same file.
+       - alt="..."   describes the image. It also becomes the caption in the viewer.
+       - width / height = the real pixel size. It stops the page from jumping
+         while images load. Check it in your file's properties.
+       - Images are NOT cropped here (ratio-auto). To force a tidy shape instead,
+         replace ratio-auto with ratio-1x1, ratio-4x5, etc.
+     ========================================================================== -->
+
+<body>
+
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="../index.html">Nachu2j</a>
+            <nav class="nav" aria-label="Main">
+                <a class="link" href="../index.html#articles">Articles</a>
+                <a class="link" href="../gallery.html">Gallery</a>
+                <a class="link" href="https://www.instagram.com/nachu2j/" target="_blank" rel="noopener">Instagram</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="article-head wrap">
+            <h1 class="title">Gallery title</h1>
+            <p class="meta">One line about this collection.</p>
+        </section>
+
+        <section class="wrap">
+            <div class="masonry">
+
+                <!-- ===== ONE IMAGE. Copy this whole <figure> for each new image. ===== -->
+                <figure>
+                    <a href="../images/froggyhappy.webp" data-lightbox>
+                        <div class="frame ratio-auto" data-reveal>
+                            <img src="../images/froggyhappy.webp" alt="Describe the image" loading="lazy" width="1600" height="1600">
+                        </div>
+                    </a>
+                </figure>
+
+                <figure>
+                    <a href="../images/penguin.jpg" data-lightbox>
+                        <div class="frame ratio-auto" data-reveal>
+                            <img src="../images/penguin.jpg" alt="Describe the image" loading="lazy" width="976" height="549">
+                        </div>
+                    </a>
+                </figure>
+
+                <figure>
+                    <a href="../images/froggy.jpg" data-lightbox>
+                        <div class="frame ratio-auto" data-reveal>
+                            <img src="../images/froggy.jpg" alt="Describe the image" loading="lazy" width="2048" height="2390">
+                        </div>
+                    </a>
+                </figure>
+
+                <figure>
+                    <a href="../images/magnified.jpg" data-lightbox>
+                        <div class="frame ratio-auto" data-reveal>
+                            <img src="../images/magnified.jpg" alt="Describe the image" loading="lazy" width="1200" height="1200">
+                        </div>
+                    </a>
+                </figure>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>2026. Ignacio González Orozco</span>
+            <a class="link" href="https://www.instagram.com/nachu2j/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+    </footer>
+
+</body>
+</html>

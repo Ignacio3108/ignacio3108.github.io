@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nachu2j’s Blog</title>
+    <meta name="description" content="Random cogitations about possibly unrelated topics.">
+
+    <!-- Tells the stylesheet that JavaScript is available (enables the image reveal). Keep it. -->
+    <script>document.documentElement.classList.add('js')</script>
+    <link rel="stylesheet" href="./styles/style.css">
+    <script src="./scripts/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ======================= HEADER / NAVIGATION =======================
+         To add a page to the menu, copy one <a> line and change href + text. -->
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="./index.html">Nachu2j</a>
+            <nav class="nav" aria-label="Main">
+                <a class="link" href="./index.html#articles">Articles</a>
+                <a class="link" href="./gallery.html">Gallery</a>
+                <a class="link" href="https://www.instagram.com/nachu2j/" target="_blank" rel="noopener">Instagram</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ============================ HERO ============================
+             Big wordmark. Each <span class="line"> slides up on page load.
+             --i sets the order of the animation (0 first, 1 second...).
+             To add a line, copy one <span class="line"> block and raise --i. -->
+        <section class="hero wrap">
+            <h1 class="display">
+                <span class="line"><span style="--i:0">Nachu2j’s</span></span>
+                <span class="line"><span style="--i:1">Blog</span></span>
+            </h1>
+
+            <div class="grid hero-text">
+                <p class="lede span-5">Random cogitations about possibly unrelated topics.</p>
+                <p class="span-5 start-7 muted">
+                    Hello there! My name is Ignacio, and I am an Argentinian guy who is passionate about
+                    understanding and enjoying stuff. Here I will reflect on a myriad of topics I am
+                    fascinated with, in no search of cohesiveness whatsoever.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- ======================== IMAGE STRIP ========================
+             Three images side by side (they stack on phones).
+             TO SWAP AN IMAGE: change src (file in /images) and alt (what the image shows).
+             TO CHANGE ITS SHAPE: change the ratio-… class
+                 ratio-1x1  square        ratio-3x2 / ratio-3x4  portrait
+                 ratio-3x2  landscape     ratio-16x9 / ratio-21x9  wide
+             TO CHANGE ITS WIDTH: change span-N (N out of 12 columns; the row should add up to 12).
+             Remove data-reveal if you don't want the wipe-in animation on that image. -->
+        <section class="section-tight wrap">
+            <div class="grid" style="align-items: end;">
+
+                <figure class="span-4" style="margin: 0;">
+                    <div class="frame ratio-3x4" data-reveal>
+                        <img src="./images/image_1.jpg" alt="My setup: a CRT television with a game on screen, and consoles below" loading="lazy">
+                    </div>
+                    <figcaption class="small muted">My setup</figcaption>
+                </figure>
+
+                <figure class="span-5" style="margin: 0;">
+                    <div class="frame ratio-1x1" data-reveal>
+                        <img src="./images/Another_Green_World.jpg" alt="Cover of Another Green World by Eno" loading="lazy">
+                    </div>
+                    <figcaption class="small muted">Eno, Another Green World</figcaption>
+                </figure>
+
+                <figure class="span-3" style="margin: 0;">
+                    <div class="frame ratio-3x2" data-reveal>
+                        <img src="./images/ps2gif.gif" alt="The PlayStation 2 start-up animation of floating blocks" loading="lazy">
+                    </div>
+                    <figcaption class="small muted">PS2 start-up</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+
+        <!-- ============================ ARTICLES ============================
+             One <a class="card"> per article. The newest goes first. -->
+        <section class="section wrap" id="articles">
+            <h2 class="heading">Articles</h2>
+
+            <div class="cards">
+
+                <!-- ---- Article card ----
+                     Whole card is a link. Change: href, src, alt, title, description, date. -->
+                <a class="card" href="./articles/13-12-2026.html">
+                    <div class="frame ratio-3x2" data-reveal>
+                        <img src="./images/penguin.jpg" alt="A penguin leaping out of the water onto the ice" loading="lazy">
+                    </div>
+                    <h3>Journal no.1</h3>
+                    <p>Just had the brilliant idea of finally getting this site operational, and that’s what I’m doing. Below is an image that represents my current state.</p>
+                    <span class="date">13 December 2026</span>
+                </a>
+
+                <!-- ---- Empty slot. Delete it once you have a second article. ---- -->
+                <div class="card">
+                    <div class="frame frame-empty ratio-3x2"></div>
+                    <h3>Next article</h3>
+                    <p>Coming soon.</p>
+                </div>
+
+                <!-- ---- COPY THIS to add a new article (remove the comment markers) ----
+                <a class="card" href="./articles/YOUR-FILE-NAME.html">
+                    <div class="frame ratio-3x2" data-reveal>
+                        <img src="./images/YOUR-IMAGE.jpg" alt="Describe the image" loading="lazy">
+                    </div>
+                    <h3>Article title</h3>
+                    <p>One or two sentences about the article.</p>
+                    <span class="date">14 December 2026</span>
+                </a>
+                -->
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================== FOOTER ============================== -->
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>2026. Ignacio González Orozco</span>
+            <a class="link" href="https://www.instagram.com/nachu2j/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+    </footer>
+
+</body>
+</html>

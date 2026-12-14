@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 1. CHANGE THE TAB TITLE -->
+    <title>Article title · Nachu2j’s Blog</title>
+
+    <!-- Paths start with ../ because articles live one folder down.
+         Keep this file inside /articles (or /templates) so the paths keep working. -->
+    <script>document.documentElement.classList.add('js')</script>
+    <link rel="stylesheet" href="../styles/style.css">
+    <script src="../scripts/main.js" defer></script>
+</head>
+
+<!-- ==========================================================================
+     TEMPLATE: ARTICLE  (text with images in between)
+
+     HOW TO USE
+       1. Copy this file into /articles and rename it, e.g. 14-12-2026.html
+       2. Replace the title, date and text.
+       3. Build the page from the BLOCKS below. Copy, paste, delete and reorder
+          them however you like. Each block is a single element inside
+          <div class="grid flow">.
+       4. Add the article to the home page (see the "COPY THIS" card in index.html).
+
+     BLOCK TYPES (all are inside the same grid)
+       A. Text           class="prose span-7 start-4"
+       B. Full-width image   class="span-12"
+       C. Two images side by side   two figures with span-6
+       D. Image + text side by side  span-7 + span-4 start-9
+       E. Pull quote     class="pullquote span-8 start-3"
+
+     IMAGE SHAPES: ratio-1x1, ratio-4x5, ratio-3x4, ratio-3x2, ratio-16x9, ratio-21x9
+     (add ratio-auto to a frame to keep an image's own proportions instead)
+     ========================================================================== -->
+
+<body>
+
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="../index.html">Nachu2j</a>
+            <nav class="nav" aria-label="Main">
+                <a class="link" href="../index.html#articles">Articles</a>
+                <a class="link" href="../gallery.html">Gallery</a>
+                <a class="link" href="https://www.instagram.com/nachu2j/" target="_blank" rel="noopener">Instagram</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <article>
+
+            <!-- 2. TITLE AND DATE -->
+            <header class="article-head wrap">
+                <a class="back link" href="../index.html#articles">All articles</a>
+                <h1 class="title">Article title</h1>
+                <p class="meta">14 December 2026</p>
+            </header>
+
+            <div class="wrap">
+                <div class="grid flow">
+
+                    <!-- ===== BLOCK A: intro text (large first paragraph) ===== -->
+                    <div class="prose span-7 start-4">
+                        <p class="lede">A short opening that tells the reader what this is about.</p>
+                    </div>
+
+                    <!-- ===== BLOCK B: FULL-WIDTH IMAGE =====
+                         Replace src and alt. Change ratio-16x9 for a different shape. -->
+                    <figure class="span-12" style="margin: 0;">
+                        <div class="frame ratio-16x9" data-reveal>
+                            <img src="../images/penguin.jpg" alt="Describe the image" loading="lazy">
+                        </div>
+                        <figcaption class="small muted">Optional caption</figcaption>
+                    </figure>
+
+                    <!-- ===== BLOCK A again: body text. Use <h2> for sub-headings. ===== -->
+                    <div class="prose span-7 start-4">
+                        <p>Body text goes here. Keep adding paragraphs; the line length is already
+                           set so it stays easy to read on any screen.</p>
+                        <h2>A sub-heading</h2>
+                        <p>More text. You can link to something with
+                           <a class="link" href="https://example.com">a link like this</a>.</p>
+                    </div>
+
+                    <!-- ===== BLOCK C: TWO IMAGES SIDE BY SIDE =====
+                         Two span-6 figures fill one row. They stack on phones. -->
+                    <figure class="span-6" style="margin: 0;">
+                        <div class="frame ratio-4x5" data-reveal>
+                            <img src="../images/froggyhappy.webp" alt="Describe the image" loading="lazy">
+                        </div>
+                        <figcaption class="small muted">Caption for the left image</figcaption>
+                    </figure>
+                    <figure class="span-6" style="margin: 0;">
+                        <div class="frame ratio-4x5" data-reveal>
+                            <img src="../images/froggy.jpg" alt="Describe the image" loading="lazy">
+                        </div>
+                        <figcaption class="small muted">Caption for the right image</figcaption>
+                    </figure>
+
+                    <!-- ===== BLOCK E: PULL QUOTE ===== -->
+                    <p class="pullquote span-8 start-3">A sentence worth pulling out of the text.</p>
+
+                    <!-- ===== BLOCK D: IMAGE + TEXT SIDE BY SIDE =====
+                         To put the image on the right instead, swap the two blocks
+                         and change start-… accordingly (text: span-4, image: span-7 start-6). -->
+                    <figure class="span-7" style="margin: 0;">
+                        <div class="frame ratio-3x2" data-reveal>
+                            <img src="../images/magnified.jpg" alt="Describe the image" loading="lazy">
+                        </div>
+                    </figure>
+                    <div class="prose span-4 start-9 align-end">
+                        <p class="small muted">A short note that sits next to the image.</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Previous / next links. Delete if you don't need them. -->
+            <nav class="wrap" aria-label="Articles">
+                <div class="pager">
+                    <a class="link" href="../index.html#articles">All articles</a>
+                </div>
+            </nav>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>2026. Ignacio González Orozco</span>
+            <a class="link" href="https://www.instagram.com/nachu2j/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+    </footer>
+
+</body>
+</html>
