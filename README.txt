@@ -9,9 +9,8 @@ FOLDERS
       gallery.html        wall of images, click to enlarge
       photo-essay.html    big images with short text
   images/             All pictures
-  styles/style.css    All the design (colours, fonts, spacing). Start at section 2.
+  styles/style.css    All the design (colours, fonts, spacing). Start at section 1.
   scripts/main.js     Image reveal animation and the gallery viewer
-  fonts/              Optional Neue Haas Grotesk files (see the note inside)
 
 ADDING AN ARTICLE
   1. Copy templates/article.html into articles/ and rename it.
@@ -19,4 +18,4 @@ ADDING AN ARTICLE
   3. Copy the "COPY THIS" card in index.html and point it to the new file.
 
 CHANGING THE LOOK
-  Open styles/style.css, section 2 (DESIGN TOKENS): colours, margins, speeds.
+  Open styles/style.css, section 1 (DESIGN TOKENS): colours, margins, speeds.

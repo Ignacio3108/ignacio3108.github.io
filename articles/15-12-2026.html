@@ -3,38 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- 1. CHANGE THE TAB TITLE -->
     <title>Journal no. 2 · Nachu2j’s Blog</title>
-
-    <!-- Paths start with ../ because articles live one folder down.
-         Keep this file inside /articles (or /templates) so the paths keep working. -->
     <script>document.documentElement.classList.add('js')</script>
     <link rel="stylesheet" href="../styles/style.css">
     <script src="../scripts/main.js" defer></script>
 </head>
-
-<!-- ==========================================================================
-     TEMPLATE: ARTICLE  (text with images in between)
-
-     HOW TO USE
-       1. Copy this file into /articles and rename it, e.g. 14-12-2026.html
-       2. Replace the title, date and text.
-       3. Build the page from the BLOCKS below. Copy, paste, delete and reorder
-          them however you like. Each block is a single element inside
-          <div class="grid flow">.
-       4. Add the article to the home page (see the "COPY THIS" card in index.html).
-
-     BLOCK TYPES (all are inside the same grid)
-       A. Text           class="prose span-7 start-4"
-       B. Full-width image   class="span-12"
-       C. Two images side by side   two figures with span-6
-       D. Image + text side by side  span-7 + span-4 start-9
-       E. Pull quote     class="pullquote span-8 start-3"
-
-     IMAGE SHAPES: ratio-1x1, ratio-4x5, ratio-3x4, ratio-3x2, ratio-16x9, ratio-21x9
-     (add ratio-auto to a frame to keep an image's own proportions instead)
-     ========================================================================== -->
 
 <body>
 
@@ -52,7 +25,6 @@
     <main>
         <article>
 
-            <!-- 2. TITLE AND DATE -->
             <header class="article-head wrap">
                 <a class="back link" href="../index.html#articles">All articles</a>
                 <h1 class="title">Journal No. 2: The value of Motion.</h1>
@@ -62,41 +34,33 @@
             <div class="wrap">
                 <div class="grid flow">
 
-                    <!-- ===== BLOCK A: intro text (large first paragraph) ===== -->
                     <div class="prose span-7">
                         <p class="lede">It is extremely easy to fall into a passive state of mind and body, and as time goes by inside that hole, habit turns into unbearable obliviousness about one's joys and aspirations. I am trying to escape from that hole, and as I hold onto the rim of it, I start peeking at the endeavours that follow the escape.</p>
                     </div>
 
-                    <!-- ===== BLOCK B: FULL-WIDTH IMAGE =====
-                         Replace src and alt. Change ratio-16x9 for a different shape. -->
-                    <figure class="span-6" style="margin: 0;">
+                    <figure class="span-6">
                         <div class="frame ratio-1x1" data-reveal>
-                            <img src="../images/the wall.jpeg" alt="The Wall original artwork" loading="lazy">
+                            <img src="../images/the-wall.jpeg" alt="The Wall original artwork" loading="lazy">
                         </div>
                         <figcaption class="small muted">Thinking it through, this concept I'm writing about has a lot to do with the core messagge of Pink Floyd's "The wall" (at least to my understanding). </figcaption>
                     </figure>
 
-                    <!-- ===== BLOCK A again: body text. Use <h2> for sub-headings. ===== -->
                     <div class="prose span-7">
                         <p>I intend to find strength to get out and embrace my true desires in my own writings, helping me process the actual path I intend to follow moving forward. I am also trying to make use of this summer to get as much closer to myself and others as possible, repelling the novel yet scary technologies modernity provides that try to grab us all at a massive scale.</p>
                     </div>
 
-                    <!-- ===== BLOCK C: TWO IMAGES SIDE BY SIDE =====
-                         Two span-6 figures fill one row. They stack on phones. -->
-                    <figure class="span-6" style="margin: 0;">
+                    <figure class="span-6">
                         <div class="frame ratio-4x5" data-reveal>
                             <img src="../images/Perseverance_Landing_Skycrane.jpg" alt="Perseverance in motion" loading="lazy">
                         </div>
                         <figcaption class="small muted">Perseverance in Motion to its own path.</figcaption>
                     </figure>
 
-                    <!-- ===== BLOCK E: PULL QUOTE ===== -->
                     <p class="pullquote span-8 start-3">True Motion opposes the friction letting you down.</p>
 
                 </div>
             </div>
 
-            <!-- Previous / next links. Delete if you don't need them. -->
             <nav class="wrap" aria-label="Articles">
                 <div class="pager">
                     <a class="link" href="../index.html#articles">All articles</a>

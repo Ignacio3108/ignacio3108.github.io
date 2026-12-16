@@ -1,50 +1,20 @@
 /* ==========================================================================
    NACHU2J — STYLESHEET
-   Black background, white type, ultra-light Neue Haas Grotesk.
+   Black background, white type, light Helvetica Neue.
 
    HOW THIS FILE IS ORGANISED
-     1. Fonts            – where Neue Haas Grotesk is loaded from
-     2. Design tokens    – colours, spacing, easing (change the look HERE)
-     3. Base             – resets and default typography
-     4. Layout           – the 12-column grid and the "slot" classes
-     5. Images           – .frame, aspect ratios and the reveal animation
-     6. Components       – header, footer, hero, cards, article, gallery...
-     7. Responsive       – phone and tablet adjustments
-     8. Reduced motion   – respects the visitor's "reduce motion" setting
+     1. Design tokens    – colours, spacing, easing (change the look HERE)
+     2. Base             – resets and default typography
+     3. Layout           – the 12-column grid and the "slot" classes
+     4. Images           – .frame, aspect ratios and the reveal animation
+     5. Components       – header, footer, hero, cards, article, gallery...
+     6. Responsive       – phone and tablet adjustments
+     7. Reduced motion   – respects the visitor's "reduce motion" setting
    ========================================================================== */
 
 
 /* ==========================================================================
-   1. FONTS
-   Neue Haas Grotesk is a paid font, so it can't be bundled here.
-   If you own a web licence, put the files in /fonts/ with the names below
-   and they will be picked up automatically.
-   If the files are missing, the stack falls back to:
-     Helvetica Neue (Mac / iPhone, has real Thin + Light weights)
-     -> Inter Tight (free, loaded from Google Fonts below, any device)
-   ========================================================================== */
-
-/* Free fallback font. Delete this line if you only use self-hosted fonts. */
-@import url("https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400&display=swap");
-
-@font-face {
-  font-family: "Neue Haas Grotesk";
-  font-weight: 200;                       /* Thin / UltraLight: headlines */
-  font-style: normal;
-  font-display: swap;
-  src: url("../fonts/NeueHaasGrotesk-Thin.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Neue Haas Grotesk";
-  font-weight: 300;                       /* Light: body text */
-  font-style: normal;
-  font-display: swap;
-  src: url("../fonts/NeueHaasGrotesk-Light.woff2") format("woff2");
-}
-
-
-/* ==========================================================================
-   2. DESIGN TOKENS
+   1. DESIGN TOKENS
    Change a value here and it changes everywhere.
    ========================================================================== */
 :root {
@@ -56,7 +26,7 @@
   --faint:  rgba(255, 255, 255, 0.07);     /* empty image slots, header edge */
 
   /* Type */
-  --font: "Neue Haas Grotesk", "Helvetica Neue", "Inter Tight", Helvetica, Arial, sans-serif;
+  --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
   --w-thin: 200;                           /* headlines */
   --w-light: 300;                          /* body */
 
@@ -74,7 +44,7 @@
 
 
 /* ==========================================================================
-   3. BASE
+   2. BASE
    ========================================================================== */
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -122,7 +92,7 @@ a { color: inherit; text-decoration: none; }
 
 
 /* ==========================================================================
-   4. LAYOUT
+   3. LAYOUT
    Everything sits inside .wrap. Inside it, use .grid for a 12-column layout
    and give each child a width with .span-N and (optionally) a starting column
    with .start-N. Example:
@@ -170,7 +140,7 @@ a { color: inherit; text-decoration: none; }
 
 
 /* ==========================================================================
-   5. IMAGES
+   4. IMAGES
    Every image lives in a .frame. The frame crops it to a fixed shape
    (pick one of the ratio classes) and runs the reveal animation.
 
@@ -208,23 +178,30 @@ a { color: inherit; text-decoration: none; }
 /* An empty slot, for "coming soon" placeholders */
 .frame-empty { border: 1px solid var(--line); background: transparent; }
 
+figure { margin: 0; }
 figcaption { margin-top: 0.75rem; }
 
-/* Reveal animation (only active when JavaScript is running) */
-.js [data-reveal] {
-  clip-path: inset(0 0 100% 0);
-  transition: clip-path 1.2s var(--ease);
+/* Reveal animation (only active when JavaScript is running).
+   A black cover slides off the image. Don't clip the frame itself: some
+   browsers then treat it as off-screen and never reveal it. */
+.js [data-reveal]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--bg);
+  pointer-events: none;
+  transition: transform 1.2s var(--ease);
 }
 .js [data-reveal] img {
   transform: scale(1.18);
   transition: transform 1.8s var(--ease-out);
 }
-.js [data-reveal].is-in { clip-path: inset(0 0 0 0); }
+.js [data-reveal].is-in::after { transform: translateY(101%); }
 .js [data-reveal].is-in img { transform: scale(1); }
 
 
 /* ==========================================================================
-   6. COMPONENTS
+   5. COMPONENTS
    ========================================================================== */
 
 /* ---- Header ------------------------------------------------------------ */
@@ -391,7 +368,7 @@ a.card:hover .frame img { transform: scale(1.045); }   /* slow zoom on hover */
 
 
 /* ==========================================================================
-   7. RESPONSIVE
+   6. RESPONSIVE
    Phones and tablets. The grid collapses to one column under 760px.
    ========================================================================== */
 @media (max-width: 760px) {
@@ -413,7 +390,7 @@ a.card:hover .frame img { transform: scale(1.045); }   /* slow zoom on hover */
 
 
 /* ==========================================================================
-   8. REDUCED MOTION
+   7. REDUCED MOTION
    If the visitor asked their device for less motion, turn it all off.
    ========================================================================== */
 @media (prefers-reduced-motion: reduce) {
@@ -423,6 +400,6 @@ a.card:hover .frame img { transform: scale(1.045); }   /* slow zoom on hover */
     animation-delay: 0s !important;
     transition-duration: 0.001ms !important;
   }
-  .js [data-reveal] { clip-path: none; }
+  .js [data-reveal]::after { display: none; }
   .js [data-reveal] img { transform: none; }
 }
